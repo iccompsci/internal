@@ -13,13 +13,13 @@
   align-items: center;
   justify-content: flex-start;
   gap: 10px;
-  background: #d9ead3;
-  color: #000;
+  background: #dce7f0;
+  color: #003b71;
   border-top: 0;
   border-radius: 2px;
   transition: background-color .15s ease;
 }
-.card:hover { background: #c9dfc1; transform: none; }
+.card:hover { background: #cbdce9; transform: none; }
 .card:focus-visible { outline-offset: 2px; }
 .card h3 {
   margin: 0;

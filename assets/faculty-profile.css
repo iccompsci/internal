@@ -31,7 +31,7 @@
   height: 180px;
   object-fit: cover;
   object-position: center 25%;
-  border: 1px solid #7b8980;
+  border: 1px solid #7b8995;
 }
 .faculty-page .faculty-portrait { float: left; margin: 0 24px 12px 0; }
 .faculty-page .faculty-headshot { margin: 0 0 22px; }

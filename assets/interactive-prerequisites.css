@@ -7,24 +7,24 @@
 .interactive-curriculum .interactive-course:focus-visible polygon{stroke:#2b6a3e!important;stroke-width:3.4!important}
 .interactive-curriculum .interactive-course:focus-visible{filter:drop-shadow(0 0 3px #517e58)}
 .interactive-curriculum .interactive-course text{pointer-events:none}
-.interactive-curriculum .map-status{font-size:13px;color:#587068}
+.interactive-curriculum .map-status{font-size:13px;color:#53616e}
 .interactive-mobile-map{display:none}
-.interactive-mobile-map summary{cursor:pointer;font-weight:700;color:#19564f;padding:12px 0;min-height:44px}
+.interactive-mobile-map summary{cursor:pointer;font-weight:700;color:#365c7e;padding:12px 0;min-height:44px}
 .interactive-mobile-map ul{padding:0;margin:12px 0;list-style:none}
-.interactive-mobile-map li{border-bottom:1px solid #cbdad3;padding:10px 0 15px}
-.interactive-mobile-map button{font:400 17px 'Times New Roman',Times,serif;padding:10px 12px;border:1px solid #719080;background:#e8f0e9;color:#203c3d;cursor:pointer;min-height:44px;width:100%;text-align:left}
-.interactive-mobile-map p{margin:7px 0 0;color:#526961;font-size:14px;line-height:1.6}
+.interactive-mobile-map li{border-bottom:1px solid #cbd8e3;padding:10px 0 15px}
+.interactive-mobile-map button{font:400 17px 'Times New Roman',Times,serif;padding:10px 12px;border:1px solid #7190aa;background:#e7eef5;color:#333333;cursor:pointer;min-height:44px;width:100%;text-align:left}
+.interactive-mobile-map p{margin:7px 0 0;color:#4f5b66;font-size:14px;line-height:1.6}
 .interactive-mobile-map .mobile-diagram-note{font-size:13px}
-.diagram-skip-link{display:inline-block;font-size:13px;font-weight:700;color:#19564f;margin-bottom:12px}
-.interactive-caption{font-size:13px;color:#5b7167;margin-top:12px}
-.interactive-prereq-dialog{border:1px solid #809e88;border-radius:8px;background:#faf9f5;color:#203c3d;width:min(580px,calc(100vw - 32px));max-width:none;box-shadow:0 18px 60px #152d2d48;padding:27px}
-.interactive-prereq-dialog::backdrop{background:#162c2bbb}
+.diagram-skip-link{display:inline-block;font-size:13px;font-weight:700;color:#365c7e;margin-bottom:12px}
+.interactive-caption{font-size:13px;color:#53616e;margin-top:12px}
+.interactive-prereq-dialog{border:1px solid #8ca6be;border-radius:8px;background:#faf9f5;color:#333333;width:min(580px,calc(100vw - 32px));max-width:none;box-shadow:0 18px 60px #17334c48;padding:27px}
+.interactive-prereq-dialog::backdrop{background:#142a40bb}
 .interactive-prereq-dialog h2{font:500 30px/1.2 Georgia,serif;margin:5px 35px 12px 0}
-.interactive-prereq-dialog p{margin:0;color:#526965;line-height:1.7}
+.interactive-prereq-dialog p{margin:0;color:#4f5b66;line-height:1.7}
 .interactive-prereq-dialog h3{font:600 18px/1.3 var(--sans);margin:23px 0 7px}
-.interactive-prereq-dialog ul{padding-left:23px;margin:5px 0 0;color:#526965}
+.interactive-prereq-dialog ul{padding-left:23px;margin:5px 0 0;color:#4f5b66}
 .interactive-prereq-dialog li{margin:4px 0}
-.interactive-prereq-close{float:right;background:transparent;border:0;cursor:pointer;font-size:30px;line-height:1;color:#335d42}
+.interactive-prereq-close{float:right;background:transparent;border:0;cursor:pointer;font-size:30px;line-height:1;color:#365c7e}
 @media(max-width:650px){.interactive-curriculum svg{display:block}.interactive-mobile-map{display:block}.interactive-prereq-dialog{padding:20px}.interactive-prereq-dialog h2{font-size:25px}}
 
 /* Subtle inline highlight for the instruction preceding interactive diagrams. */
