@@ -83,7 +83,7 @@
   background-position: center;
   background-repeat: no-repeat;
 }
-.hero { display: block; padding: 60px 36px 42px; min-height: 0; }
+.hero { display: block; padding: 60px 36px 12px; min-height: 0; }
 .hero > div:first-child { max-width: 100%; }
 .hero p { max-width: 900px; }
 /* Let the transparent portraits sit directly on the shared background.
@@ -137,15 +137,18 @@
 .group#explore .explore-intro { margin: 0 0 18px; }
 
 @media (max-width: 800px) {
-  .hero { padding: 42px 16px 46px; min-height: 0; }
+  .hero { padding: 42px 16px 12px; min-height: 0; }
 }
 
 /* On phones, preserve the typographic hierarchy without an oversized hero. */
 @media (max-width: 520px) {
-  .hero { padding: 30px 14px 32px; }
+  .hero { padding: 30px 14px 8px; }
   .hero h1 { font-size: clamp(34px, 8vw, 42px); line-height: 1.16; }
   .faculty-strip { margin-bottom: 18px; }
 }
 
 /* Small institutional gold accents, without changing card dimensions. */
 .card { box-shadow: inset 3px 0 #ffbb00; }
+
+/* Bring the faculty portraits closer to the landing subtitle. */
+.landing-intro .hero .hero-subtitle { margin-bottom: 0; }
