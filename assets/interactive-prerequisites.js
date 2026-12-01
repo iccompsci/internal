@@ -100,12 +100,12 @@
         const id = node.querySelector(':scope > title')?.textContent.trim();
         const name = courseNames[id];
         const description = descriptions[name];
-        // Only the two green course categories are interactive. An unfilled
+        // Only the two blue course categories are interactive. An unfilled
         // contextual node may have a description elsewhere, but its border
         // must not act as a hidden click target.
         const shape = node.querySelector(':scope > polygon, :scope > ellipse, :scope > path');
         const fill = shape?.getAttribute('fill')?.toLowerCase();
-        if (!name || !description || !['#899a83', '#d9ead3'].includes(fill)) return;
+        if (!name || !description || !['#769ab9', '#dce7f0'].includes(fill)) return;
         node.classList.add('interactive-course');
         node.setAttribute('role', 'button');
         node.setAttribute('tabindex', '0');

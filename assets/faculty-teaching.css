@@ -18,11 +18,11 @@
 .faculty-teaching .interactive-course { cursor: pointer; outline: none; }
 .faculty-teaching .interactive-course:hover polygon,
 .faculty-teaching .interactive-course:focus-visible polygon {
-  stroke: #2b6a3e !important;
+  stroke: #365c7e !important;
   stroke-width: 3.4 !important;
 }
 .faculty-teaching .interactive-course:focus-visible {
-  filter: drop-shadow(0 0 3px #517e58);
+  filter: drop-shadow(0 0 3px #52799a);
 }
 .faculty-teaching .interactive-course text { pointer-events: none; }
 .faculty-course-dialog .faculty-course-status {

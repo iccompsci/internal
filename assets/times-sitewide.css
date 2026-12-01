@@ -87,3 +87,6 @@ body:not(:has(.poster-gallery, .poster-transcript)) main :is(
     box-shadow: 0 2px 18px rgba(23, 41, 40, .10);
   }
 }
+
+/* Landing subtitle: between the hero heading and ordinary prose. */
+body:not(:has(.poster-gallery, .poster-transcript)) main .hero .hero-subtitle { font-size: clamp(23px, 3vw, 36px) !important; line-height: 1.3; color: #365c7e; }

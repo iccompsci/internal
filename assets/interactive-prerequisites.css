@@ -4,8 +4,8 @@
 .interactive-curriculum svg text{font-family:'Times New Roman',Times,serif!important;font-weight:400!important;letter-spacing:0}
 .interactive-curriculum .interactive-course{cursor:pointer;outline:none}
 .interactive-curriculum .interactive-course:hover polygon,
-.interactive-curriculum .interactive-course:focus-visible polygon{stroke:#2b6a3e!important;stroke-width:3.4!important}
-.interactive-curriculum .interactive-course:focus-visible{filter:drop-shadow(0 0 3px #517e58)}
+.interactive-curriculum .interactive-course:focus-visible polygon{stroke:#365c7e!important;stroke-width:3.4!important}
+.interactive-curriculum .interactive-course:focus-visible{filter:drop-shadow(0 0 3px #52799a)}
 .interactive-curriculum .interactive-course text{pointer-events:none}
 .interactive-curriculum .map-status{font-size:13px;color:#53616e}
 .interactive-mobile-map{display:none}

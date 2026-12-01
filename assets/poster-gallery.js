@@ -5,9 +5,6 @@ const title = document.getElementById('poster-dialog-title');
 const original = document.getElementById('poster-original');
 
 if (dialog && image && viewer && title && original && typeof dialog.showModal === 'function') {
-  const textLink = document.createElement('a');
-  textLink.textContent = 'Read text version ↗';
-  dialog.querySelector('.poster-dialog-actions')?.insertBefore(textLink, document.getElementById('poster-close'));
   const zoomButton = document.createElement('button');
   zoomButton.type = 'button';
   zoomButton.textContent = 'Zoom poster';
@@ -27,7 +24,6 @@ if (dialog && image && viewer && title && original && typeof dialog.showModal ==
       const thumb = link.querySelector('img');
       title.textContent = card?.querySelector('h2')?.textContent || 'Research poster';
       original.href = link.href;
-      textLink.href = 'poster-text/' + link.href.split('/').pop().replace(/\.pdf(?:\?.*)?$/i, '.html');
       image.src = thumb.src;
       image.alt = `Enlarged poster: ${title.textContent}`;
       viewer.classList.remove('is-zoomed');

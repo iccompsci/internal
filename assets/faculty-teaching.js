@@ -30,8 +30,8 @@
   };
 
   const statusFromFill = fill => {
-    if (fill === '#899a83') return 'Taught regularly';
-    if (fill === '#d9ead3') return 'Taught in the past';
+    if (fill === '#769ab9') return 'Taught regularly';
+    if (fill === '#dce7f0') return 'Taught in the past';
     return null;
   };
 
