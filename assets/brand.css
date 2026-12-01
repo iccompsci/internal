@@ -149,4 +149,3 @@
 
 /* Small institutional gold accents, without changing card dimensions. */
 .card { box-shadow: inset 3px 0 #ffbb00; }
-.hero h1::after { content: ''; display: block; width: 60px; height: 3px; background: #ffbb00; margin: 16px auto 0; }

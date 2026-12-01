@@ -95,3 +95,11 @@ body:not(:has(.poster-gallery, .poster-transcript)) main .hero .hero-subtitle { 
 body:not(:has(.poster-gallery, .poster-transcript)) main .landing-intro .hero :is(h1, .hero-subtitle) { text-align: center; margin-left: auto; margin-right: auto; }
 /* Shared navigation accent, including the standalone alumni page. */
 .site-header .nav a:hover, .site-header .nav a:focus-visible { text-decoration: underline; text-decoration-color: #ffbb00; text-decoration-thickness: 2px; text-underline-offset: 5px; }
+
+/* Quiet vertical gold accents on interior titles. Program pages have hidden
+   H1 titles, so accent their visible section headings instead. */
+main:not(:has(.landing-intro)) h1:not(.visually-hidden),
+main:has(h1.visually-hidden) :is(.text-section, .curriculum-section, .sheet-section) h2 {
+  border-inline-start: 3px solid #ffbb00;
+  padding-inline-start: .45em;
+}
