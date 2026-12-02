@@ -52,7 +52,7 @@
     container.append(list);
   }
 
-  function incomingDescription(id, edges, nested = false) {
+  function incomingDescription(id, edges) {
     const parents = edges.filter(edge => edge.to === id);
     if (!parents.length) return 'No prerequisite arrows are shown.';
     const names = parents.map(edge => {

@@ -70,6 +70,23 @@ body:not(:has(.poster-gallery, .poster-transcript)) main :is(
   font-size: inherit !important;
 }
 
+/* Ordinary consecutive prose paragraphs share one 18px gap. Headings,
+   figures, list items, course entries, profile credits and compact gallery
+   metadata retain their own component spacing. */
+main { --paragraph-gap: 18px; }
+main :is(.text-section, .faculty-page, .profile, .tisa-main, .opportunities, .micro-item, .transcript-body) p:has(+ p:not(.details, .contributor)):not(.details, .contributor),
+main .section-heading p:has(+ p) {
+  margin-block-end: var(--paragraph-gap);
+}
+main :is(.text-section, .faculty-page, .profile, .tisa-main, .opportunities, .micro-item, .transcript-body) p + p:not(.details, .contributor),
+main .section-heading p + p {
+  margin-block-start: 0;
+}
+/* An opening or closing paragraph needs no extra margin at the section edge. */
+main .text-section p:first-child { margin-block-start: 0; }
+main .text-section p:last-child { margin-block-end: 0; }
+main .text-section h2 + p { margin-block-start: 0; }
+
 /* Outer sheet and inner content are separate sizing layers on every page. */
 body > :is(.site-header, main, .footer) {
   box-sizing: border-box;

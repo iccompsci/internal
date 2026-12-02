@@ -2,6 +2,4 @@
 .skip-link:focus{transform:translateY(0)}
 .crumbs,.site-note,.map-caption{color:#4f5b66}
 .interactive-caption{color:#4f5b66}
-.poster-copy a[href*="poster-text/"]{display:inline-block;margin:6px 0 0 15px;font-size:13px;font-weight:700;color:#365c7e}
-.poster-copy a[href*="poster-text/"]:focus-visible{outline:3px solid #365c7e;outline-offset:3px}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto!important}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}

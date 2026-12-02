@@ -21,14 +21,14 @@
 .faculty-teaching > svg.landscape-diagram { display: none !important; }
 @media (min-width: 1100px) {
   .interactive-curriculum.landscape-ready,
-  .faculty-teaching.landscape-ready { width: 100%; max-width: 1273px; }
+  .faculty-teaching.landscape-ready { width: 100%; max-width: 100%; }
   .cs-curriculum .diagram-frame:has(.landscape-ready) { max-width: none; }
   .interactive-curriculum.landscape-ready > svg.portrait-diagram,
   .faculty-teaching.landscape-ready > svg.portrait-diagram { display: none !important; }
   .interactive-curriculum.landscape-ready > svg.landscape-diagram,
   .faculty-teaching.landscape-ready > svg.landscape-diagram {
     display: block !important;
-    width: 100%; max-width: 1273px; height: auto; background: transparent;
+    width: 100%; max-width: 100%; height: auto; background: transparent;
   }
 }
 
