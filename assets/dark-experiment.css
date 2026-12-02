@@ -1,0 +1,69 @@
+/* Experimental dark palette, internal review only.
+   Remove this stylesheet and its links to restore the approved light design. */
+:root {
+  color-scheme: dark;
+  --paper: #22262b;
+  --cream: #22262b;
+  --ink: #e4e2dc;
+  --body: #e4e2dc;
+  --muted: #b8c0c9;
+  --green: #accbe6;
+  --mist: #303d4b;
+  --line: #485462;
+  --dark-heading: #b4d1e9;
+  --dark-surface: #2d3742;
+}
+html, body { background: #15181c !important; color: var(--ink); }
+body > :is(.site-header, main, .footer) {
+  background-color: var(--paper);
+  box-shadow: none;
+}
+:is(h1,h2,h3,h4,h5,h6,.site-title,.logo) { color: var(--dark-heading) !important; }
+main :is(p,li,dt,dd,figcaption,blockquote), .footer,
+.interactive-prereq-dialog :is(p,ul,li) { color: var(--ink) !important; }
+main :is(.pending-content,.contributor,.poster-category,.site-note,.crumbs,.map-status,.interactive-caption),
+.faculty-course-dialog .faculty-course-status { color: var(--muted) !important; }
+a, main p a, main li a, .site-header .nav a,
+.interactive-prereq-close, .interactive-mobile-map summary,
+.poster-dialog-actions :is(a,button) { color: var(--green) !important; }
+a:focus-visible, button:focus-visible { outline-color: #ffbb00; }
+body main .hero .hero-subtitle { color: #accbe6 !important; }
+.landing-intro {
+  background-image: linear-gradient(rgba(34,38,43,.94),rgba(34,38,43,.94)),
+    url('illustrations/cs-binary-depth-matched.png');
+}
+.card, .poster-card, .todo, .pill, .transcript-note,
+.interactive-mobile-map button { background: var(--dark-surface); color: var(--ink); border-color: var(--line); }
+.card:hover, .section-nav a:hover, .opportunities .major-details summary:hover,
+.opportunities .relevance-mark:hover, .opportunities .relevance-mark:focus-visible { background: #394b5c; }
+.card h3 { color: #c2d9ed !important; }
+.site-header,.footer,.profile,.poster-card,.poster-card>a,.poster-dialog-top,
+.interactive-mobile-map li,.course-entry + .course-entry,
+.opportunities :is(th,td,.major-details,.table-scroll),
+.transcript-body,.diagram-frame, .answer { border-color: var(--line) !important; }
+:is(.interactive-prereq-dialog,.poster-dialog) {
+  background: var(--paper); color: var(--ink); border-color: var(--line);
+}
+:is(.interactive-prereq-dialog,.poster-dialog)::backdrop { background: #080b10cc; }
+.poster-preview-scroll { background: #171b20; }
+.poster-card>a { background: #e4e2dc; } /* Preserve readable original poster art. */
+.diagram-instruction { background: #59451e; color: #ffe4a2; }
+.skip-link, .skip:focus { background: #303d4b; color: #e4e2dc !important; border-color: #accbe6; }
+.opportunities .table-scroll,.opportunities .school-row .school-spacer { background: var(--paper); }
+.opportunities thead th,.opportunities .school-row th,.opportunities .caution { background: var(--dark-surface); }
+.opportunities :is(.relevance-mark,.no-highlight,.detail-count) { color: var(--green); }
+.tisa-carousel-controls button { background: var(--dark-surface); color: var(--green); border-color: var(--line); }
+.tisa-carousel-controls button:hover { background: #394b5c; }
+.tisa-carousel-controls button:focus-visible { outline-color: #ffbb00; }
+/* Retain the original SVG fill attributes (used by the interaction scripts),
+   node geometry, opacity, and prerequisite arrow patterns. */
+:is(.interactive-curriculum,.faculty-teaching) svg { background: transparent !important; }
+:is(.interactive-curriculum,.faculty-teaching) svg polygon[fill="#faf9f5"] { fill: var(--paper); }
+:is(.interactive-curriculum,.faculty-teaching) svg .node text { fill: #111923; }
+:is(.interactive-curriculum,.faculty-teaching) svg .node[opacity="0.25"] text { fill: #e4e2dc; }
+:is(.interactive-curriculum,.faculty-teaching) svg .node[opacity="0.25"] polygon { stroke: #c1cbd6; }
+:is(.interactive-curriculum,.faculty-teaching) svg .edge [stroke="black"] { stroke: #b7c3cf; }
+:is(.interactive-curriculum,.faculty-teaching) svg .edge [fill="black"] { fill: #b7c3cf; }
+:is(.interactive-curriculum,.faculty-teaching) svg .edge [stroke="lightgray"] { stroke: #596571; }
+:is(.interactive-curriculum,.faculty-teaching) svg .edge [fill="lightgray"] { fill: #596571; }
+:is(.interactive-curriculum,.faculty-teaching) .interactive-course:is(:hover,:focus-visible) polygon { stroke: #ffbb00 !important; }
