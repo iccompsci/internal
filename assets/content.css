@@ -65,3 +65,12 @@
 .minor-opening:not([style]) h1 { margin: 0 0 18px; }
 .minor-opening:not([style]) p { font-size: 17px; line-height: 1.8; margin: 0; }
 .pending-content { color: #53616e; font-style: italic; }
+
+/* Keep the Interested-to-Course Descriptions transition compact. */
+#interested:has(+ #courses) { padding-bottom: 20px; }
+#interested:has(+ #courses) p:last-child { margin-bottom: 0; }
+#interested + #courses { padding-top: 20px; }
+@media (max-width: 650px) {
+  #interested:has(+ #courses) { padding-bottom: 16px; }
+  #interested + #courses { padding-top: 16px; }
+}
