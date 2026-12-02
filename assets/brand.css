@@ -78,7 +78,7 @@
   /* A single, uninterrupted backdrop behind both text and transparent portraits. */
   background-image:
     linear-gradient(rgba(250,249,245,.87),rgba(250,249,245,.87)),
-    url('illustrations/cs-binary-depth-matched.png');
+    url('illustrations/cs-binary-depth-matched-1400.webp');
   background-size: cover;
   background-position: center;
   background-repeat: no-repeat;
