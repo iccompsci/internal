@@ -173,7 +173,7 @@
   box-shadow: 0 18px 60px #17334c48;
 }
 .contact-dialog::backdrop { background: #142a40aa; }
-.contact-dialog form { display: flex; justify-content: flex-end; margin: 18px 0 0; }
+.contact-dialog form { display: flex; justify-content: center; margin: 18px 0 0; }
 .contact-close {
   min-height: 44px;
   padding: 5px 14px;
