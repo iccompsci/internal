@@ -4,7 +4,11 @@
   const invitation = document.getElementById('contact-invitation');
   if (!opener || !dialog || !invitation || typeof dialog.showModal !== 'function') return;
   dialog.append(invitation);
-  opener.hidden = false;
-  opener.addEventListener('click', () => dialog.showModal());
+  opener.setAttribute('aria-haspopup', 'dialog');
+  opener.setAttribute('aria-controls', 'contact-dialog');
+  opener.addEventListener('click', event => {
+    event.preventDefault();
+    dialog.showModal();
+  });
   dialog.addEventListener('close', () => opener.focus());
 })();
